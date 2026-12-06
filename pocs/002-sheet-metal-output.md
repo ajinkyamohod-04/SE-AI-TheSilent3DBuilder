@@ -20,3 +20,7 @@ Check whether a native Solid Edge sheet-metal part produces a traceable set of f
 5. Record pass, fail, unknown, or not applicable per check. Run this as a proposed test with engineering review before defining production rules.
 
 Status: Pilot specified. Compatibility and output validation are pending a live Solid Edge run.
+
+## Follow-on fixture — nonuniform hole pattern
+
+[Piotr Andrzejewski's PartHelper](https://github.com/piotr-andrzejewski/Solid-Edge/blob/main/PartHelper.cs) illustrates creating holes at explicit coordinates in a Solid Edge PartDocument. Use that pattern as a test idea for a native .psm fixture after the single-hole case passes. Create three nonuniformly spaced holes on the bracket's flat face using the installed sheet-metal tools. Record their centers and diameters from the flat reference and verify all three in the exported DXF, along with the linked Draft annotations. Applicability of the PartDocument macro to .psm and permission to reuse its source are unverified.
