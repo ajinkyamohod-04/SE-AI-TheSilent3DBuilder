@@ -45,3 +45,15 @@ Both variables are absolute local paths to the CLI executable and input list. Se
 
 **Status**  
 Integration documented. Preset names are pilot choices and the Windows run is pending.
+## VarHandler parameter sweep
+
+Use [SolidEdge-VarHandler](https://github.com/farfilli/SolidEdge-VarHandler) as a standalone GPL-3.0 Windows test utility. It can step Solid Edge variables, update the document, and export observations to Excel. Record the VarHandler release, Solid Edge build, input variable, units, limits, and linked fixture in the case.
+
+1. Create a native Solid Edge plate and linked Draft. On scratch copies, expose one driving variable for plate width. Record the nominal value and verify that the Draft resolves the copied part.
+2. Use VarHandler to exercise three illustrative widths: 80, 100, and 120 mm. Keep hole geometry fixed. Enable document updates and verify the actual width and rebuild result in Solid Edge at each point.
+3. At each checkpoint, update the linked Draft and capture the Dimension Tracker evidence. The expected result is a matching width dimension and zero new detachments after the verified update. Record lost links, skipped points, and failed rebuilds or updates as evidence gaps for DRAFT-001.
+4. Restore nominal width and verify the model and drawing return to the baseline. Keep Excel exports and CAD files in the scratch workspace. Record expected and observed values, rule outcome, and evidence reference for each checkpoint in the case.
+5. Keep the existing edge-removal fixture as the known-detachment case. The width sweep exercises a normal parametric change and adds a repeatability check.
+
+Status: Procedure documented. No live VarHandler run has been performed.
+
