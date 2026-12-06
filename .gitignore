@@ -1,0 +1,6 @@
+# Keep native Solid Edge files out of the public repository.
+*.[dD][fF][tT]
+*.[pP][aA][rR]
+*.[pP][sS][mM]
+*.[aA][sS][mM]
+/local-inputs/
