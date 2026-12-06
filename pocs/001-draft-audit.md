@@ -26,3 +26,22 @@ Use [Tyler Wagler's SolidEdge-MCP](https://github.com/tylerwagler/SolidEdge-MCP)
 5. Report style observations independently against the engineering-approved template. Leave unsupported style values unknown and record the manual comparison time.
 
 Reuse the bridge as-is if it provides sufficient repeatable evidence. Add the narrow collector only if the gap is reproduced. The local review established candidate coverage from upstream documentation. Runtime results are pending.
+
+## Housekeeper batch checks and style trial
+
+Use [Solid Edge Housekeeper](https://github.com/rmcanany/SolidEdgeHousekeeper) as an external Windows utility. Keep the installed release and local presets outside this repository. Record the Housekeeper release, Solid Edge build, preset settings, input IDs, and report locations in the case. Close the pilot's MCP-controlled CAD session before starting Housekeeper. Use only unmanaged scratch copies with links resolved to copied models.
+
+1. **Establish a baseline.** Run a checks-only Housekeeper preset on the Draft copies. Select the detached-dimension and missing-link checks if available in the installed release. Run it first in the GUI and compare the findings with the known-good and known-bad fixtures. Use a separate model preset later for failed features and missing assembly links.
+2. **Try CLI repeatability.** Save the checked preset locally as `PilotDraftChecks`. Create a text file with an explicit list of full paths to the scratch Drafts. Run the experimental CLI as shown below. Capture its output and any referenced logs. Confirm every expected input was processed. Empty output, an unreadable log, or an unverified batch leaves the corresponding findings unknown.
+3. **Cross-check the Draft rule.** Treat batch detachment findings as leads. Use the Dimension Tracker before and after the view update on the same fixture to establish which detachments are new. A batch log alone cannot establish DRAFT-001 unless it gives the required dimension-level evidence and verified coverage.
+4. **Preview a style correction.** On a separate copy with a known style deviation, record the expected and observed value before running `Update Drawing Styles from Template`. Select only the intended style option and the approved template revision. Reopen the copy and check the changed style, model links, and affected views before presenting the result for review. Housekeeper documents support for dimension, drawing-view, line, table, and text styles. Fill, hatch, and SmartFrame styles need separate checks.
+5. **Decide whether to automate.** Verify that the clean and defective fixtures give expected results across repeated runs. Record coverage and time saved. Build a log adapter only after the log format and per-file outcomes are verified on the selected release.
+
+```powershell
+& $HousekeeperCli -P 'PilotDraftChecks' -L $ScratchDraftList
+```
+
+Both variables are absolute local paths to the CLI executable and input list. See the [upstream command-line documentation](https://github.com/rmcanany/SolidEdgeHousekeeper#command-line) for the installed release.
+
+**Status**  
+Integration documented. Preset names are pilot choices and the Windows run is pending.
