@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "scope": "Krack conventional High Efficiency H-Series, representative submittals",
+  "units": "in",
+  "status": "reference_only",
+  "drawing_library": "https://www.krack.com/en/krack-autocad-and-revit-files",
+  "cabinet_members": [
+    {
+      "id": "small-indoor-standard",
+      "size": "small",
+      "environment": "indoor",
+      "base": "standard",
+      "drawing_id": "PD-000000004",
+      "drawing_revision": "E",
+      "source_url": "https://www.krack.com/ns/Installation_Operation_Manual/IO_H-Series_HE_0708232_EN.pdf",
+      "overall": {
+        "length": 45.9,
+        "width": 32.1,
+        "height": 24.4
+      },
+      "mounting": null
+    },
+    {
+      "id": "small-indoor-heavy_duty",
+      "size": "small",
+      "environment": "indoor",
+      "base": "heavy_duty",
+      "drawing_id": "PD-000000009",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000009D.pdf#page=1",
+      "overall": {
+        "length": 44.9,
+        "width": 29.6,
+        "height": 32.1
+      },
+      "mounting": null
+    },
+    {
+      "id": "small-outdoor-standard",
+      "size": "small",
+      "environment": "outdoor",
+      "base": "standard",
+      "drawing_id": "PD-000000013",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000013D.pdf#page=1",
+      "overall": {
+        "length": 45.9,
+        "width": 32.6,
+        "height": 24.4
+      },
+      "mounting": null
+    },
+    {
+      "id": "small-outdoor-heavy_duty",
+      "size": "small",
+      "environment": "outdoor",
+      "base": "heavy_duty",
+      "drawing_id": "PD-000000017",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/Installation_Operation_Manual/IO_H-Series_HE_0708232_EN.pdf",
+      "overall": {
+        "length": 44.1,
+        "width": 32.4,
+        "height": 32.1
+      },
+      "mounting": null
+    },
+    {
+      "id": "medium-indoor-standard",
+      "size": "medium",
+      "environment": "indoor",
+      "base": "standard",
+      "drawing_id": "PD-000000005",
+      "drawing_revision": "E",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000005E.pdf#page=1",
+      "overall": {
+        "length": 52.0,
+        "width": 34.9,
+        "height": 41.9
+      },
+      "mounting": null
+    },
+    {
+      "id": "medium-indoor-heavy_duty",
+      "size": "medium",
+      "environment": "indoor",
+      "base": "heavy_duty",
+      "drawing_id": "PD-000000010",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000010D.pdf#page=1",
+      "overall": {
+        "length": 53.0,
+        "width": 37.3,
+        "height": 49.6
+      },
+      "mounting": null
+    },
+    {
+      "id": "medium-outdoor-standard",
+      "size": "medium",
+      "environment": "outdoor",
+      "base": "standard",
+      "drawing_id": "PD-000000014",
+      "drawing_revision": "E",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000014E.pdf#page=1",
+      "overall": {
+        "length": 52.0,
+        "width": 35.0,
+        "height": 42.0
+      },
+      "mounting": {
+        "span_length": 45.8,
+        "span_width": 28.2,
+        "hole_diameter": 0.5,
+        "hole_count": 4
+      }
+    },
+    {
+      "id": "medium-outdoor-heavy_duty",
+      "size": "medium",
+      "environment": "outdoor",
+      "base": "heavy_duty",
+      "drawing_id": "PD-000000018",
+      "drawing_revision": "E",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000018E.pdf#page=1",
+      "overall": {
+        "length": 50.1,
+        "width": 35.0,
+        "height": 49.7
+      },
+      "mounting": {
+        "span_length": 40.9,
+        "span_width": 31.5,
+        "hole_diameter": 0.562,
+        "hole_count": 4
+      }
+    },
+    {
+      "id": "large-indoor-standard",
+      "size": "large",
+      "environment": "indoor",
+      "base": "standard",
+      "drawing_id": "PD-000000006",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000006D.pdf#page=1",
+      "overall": {
+        "length": 88.0,
+        "width": 34.9,
+        "height": 42.0
+      },
+      "mounting": null
+    },
+    {
+      "id": "large-indoor-heavy_duty",
+      "size": "large",
+      "environment": "indoor",
+      "base": "heavy_duty",
+      "drawing_id": "PD-000000011",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000011D.pdf#page=1",
+      "overall": {
+        "length": 53.7,
+        "width": 37.5,
+        "height": 90.7
+      },
+      "mounting": null
+    },
+    {
+      "id": "large-outdoor-standard",
+      "size": "large",
+      "environment": "outdoor",
+      "base": "standard",
+      "drawing_id": "PD-000000015",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000015D.pdf#page=1",
+      "overall": {
+        "length": 88.0,
+        "width": 35.0,
+        "height": 41.9
+      },
+      "mounting": null
+    },
+    {
+      "id": "large-outdoor-heavy_duty",
+      "size": "large",
+      "environment": "outdoor",
+      "base": "heavy_duty",
+      "drawing_id": "PD-000000019",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000019D.pdf#page=1",
+      "overall": {
+        "length": 86.1,
+        "width": 35.0,
+        "height": 49.6
+      },
+      "mounting": null
+    },
+    {
+      "id": "extra_large-indoor-standard",
+      "size": "extra_large",
+      "environment": "indoor",
+      "base": "standard",
+      "drawing_id": "PD-000000007",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/Installation_Operation_Manual/IO_H-Series_HE_0708232_EN.pdf",
+      "overall": {
+        "length": 103.0,
+        "width": 34.9,
+        "height": 54.4
+      },
+      "mounting": null
+    },
+    {
+      "id": "extra_large-indoor-heavy_duty",
+      "size": "extra_large",
+      "environment": "indoor",
+      "base": "heavy_duty",
+      "drawing_id": "PD-000000012",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/Installation_Operation_Manual/IO_H-Series_HE_0708232_EN.pdf",
+      "overall": {
+        "length": 101.1,
+        "width": 34.8,
+        "height": 62.1
+      },
+      "mounting": null
+    },
+    {
+      "id": "extra_large-outdoor-standard",
+      "size": "extra_large",
+      "environment": "outdoor",
+      "base": "standard",
+      "drawing_id": "PD-000000016",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000016D.pdf#page=1",
+      "overall": {
+        "length": 103.0,
+        "width": 35.1,
+        "height": 54.5
+      },
+      "mounting": null
+    },
+    {
+      "id": "extra_large-outdoor-heavy_duty",
+      "size": "extra_large",
+      "environment": "outdoor",
+      "base": "heavy_duty",
+      "drawing_id": "PD-000000020",
+      "drawing_revision": "D",
+      "source_url": "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000020D.pdf#page=1",
+      "overall": {
+        "length": 101.0,
+        "width": 34.7,
+        "height": 62.1
+      },
+      "mounting": null
+    }
+  ],
+  "receiver_reference": {
+    "scope": "Medium cabinet only, condenser code B",
+    "source_url": "https://www.krack.com/ns/Technical-Documents/HE_HSCU.pdf#page=80",
+    "rows": [
+      {
+        "base": "standard",
+        "condenser_code": "B",
+        "orientation": "vertical",
+        "options": [
+          {
+            "code": "C",
+            "diameter": 6,
+            "axial_dimension": 23
+          },
+          {
+            "code": "D",
+            "diameter": 6,
+            "axial_dimension": 30
+          },
+          {
+            "code": "E",
+            "diameter": 8.625,
+            "axial_dimension": 30
+          }
+        ]
+      },
+      {
+        "base": "heavy_duty",
+        "condenser_code": "B",
+        "orientation": "horizontal",
+        "options": [
+          {
+            "code": "D",
+            "diameter": 6,
+            "axial_dimension": 30
+          },
+          {
+            "code": "E",
+            "diameter": 8.625,
+            "axial_dimension": 30
+          },
+          {
+            "code": "F",
+            "diameter": 10.75,
+            "axial_dimension": 30
+          },
+          {
+            "code": "G",
+            "diameter": 10.75,
+            "axial_dimension": 38
+          }
+        ]
+      }
+    ]
+  }
+}

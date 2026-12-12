@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "scope": "Representative Medium Outdoor Standard and Heavy-Duty assemblies",
+  "status": "reference_only",
+  "members": ["medium-outdoor-standard", "medium-outdoor-heavy_duty"],
+  "sources": [
+    "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000014E.pdf",
+    "https://www.krack.com/ns/CAD-Drawings/H-Series/High_Efficiency/PD000000018E.pdf"
+  ],
+  "items": [
+    {"id": 10, "name": "Base assembly", "quantity": 1, "part_number": null, "condition": "selected cabinet base"},
+    {"id": 20, "name": "Outdoor housing assembly", "quantity": 1, "part_number": null, "condition": "outdoor cabinet"},
+    {"id": 30, "name": "Condenser assembly", "quantity": 1, "part_number": null, "condition": "verified condenser code"},
+    {"id": 40, "name": "Compressor", "quantity": 1, "part_number": null, "condition": "selected single-compressor pilot"},
+    {"id": 50, "name": "Receiver", "quantity": 1, "part_number": null, "condition": "receiver-equipped pilot and verified receiver code"},
+    {"id": 60, "name": "Accumulator", "quantity": null, "part_number": null, "condition": "verify selected unit"},
+    {"id": 70, "name": "Suction filter", "quantity": null, "part_number": null, "condition": "shown in Standard reference; verify selected unit"},
+    {"id": 80, "name": "Oil separator", "quantity": null, "part_number": null, "condition": "shown in Heavy-Duty reference; verify selected unit"},
+    {"id": 90, "name": "Control panel assembly", "quantity": 1, "part_number": null, "condition": "verified electrical configuration"},
+    {"id": 110, "name": "Internal tubing, fittings, and hardware", "quantity": null, "part_number": null, "condition": "requires approved route and assembly documentation"}
+  ],
+  "interfaces": [
+    {"id": "suction_inlet", "location": null, "size": null},
+    {"id": "liquid_outlet", "location": null, "size": null}
+  ]
+}
